@@ -32,7 +32,7 @@ public class DataProviderCompilerTest {
         KieServices kieServices = KieServices.Factory.get();  
         KieModuleModel kieModuleModel = kieServices.newKieModuleModel();
   
-        KieBaseModel baseModel = kieModuleModel.newKieBaseModel("FileSystemKBase").addPackage("rules");
+        KieBaseModel baseModel = kieModuleModel.newKieBaseModel("FileSystemKBase").addPackage("*");
         baseModel.newKieSessionModel("FileSystemKSession");  
         KieFileSystem fileSystem = kieServices.newKieFileSystem();  
   
